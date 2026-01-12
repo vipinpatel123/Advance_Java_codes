@@ -1,0 +1,14 @@
+<%@ page session="false"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Members Page</title>
+</head>
+<body>
+<%
+ HttpSession session=request.getSession(false);
+    
+%>
+</body>
+</html>

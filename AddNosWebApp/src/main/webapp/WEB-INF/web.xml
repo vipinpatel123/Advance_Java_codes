@@ -1,0 +1,27 @@
+<web-app>
+  <display-name>AddNosWebApp</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+  <servlet>
+      <servlet-class>myservlets.AddNosServlet</servlet-class>
+                      <servlet-name>AddNosServlet</servlet-name>
+              </servlet>
+              <servlet-mapping>
+                       <servlet-name>AddNosServlet</servlet-name>
+                       <url-pattern>/AddNosServlet</url-pattern>
+               </servlet-mapping>
+               <servlet>
+                <servlet-class>myservlets.DisplayResultServlet</servlet-class>
+                      <servlet-name>DisplayResultServlet</servlet-name>
+              </servlet>
+              <servlet-mapping>
+                       <servlet-name>DisplayResultServlet</servlet-name>
+                       <url-pattern>/DisplayResultServlet</url-pattern>
+               </servlet-mapping>
+  </web-app>

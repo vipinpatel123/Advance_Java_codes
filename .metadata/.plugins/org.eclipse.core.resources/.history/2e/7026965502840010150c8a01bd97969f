@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Home page</title>
+</head>
+<body>
+<form action="WelcomeServlet" method="get">
+Enter Your Name:<br>
+<input type="text" name="username"/><br/>
+<button type="submit">Click Me</button>
+</form>
+</body>
+</html>

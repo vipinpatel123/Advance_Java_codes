@@ -1,0 +1,15 @@
+127.0.0.1 - - [07/Aug/2025:10:40:15 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:40:17 +0530] "GET /includedirdemo/home.html HTTP/1.1" 200 249
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:40:17 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:40:31 +0530] "GET /includedirdemo/welcome.jsp?username=vipin+patel HTTP/1.1" 200 236
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:40:36 +0530] "GET /includedirdemo/welcome.jsp?username=vipin+patel HTTP/1.1" 200 236
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:40:37 +0530] "GET /includedirdemo/welcome.jsp?username=vipin+patel HTTP/1.1" 200 236
+127.0.0.1 - - [07/Aug/2025:10:55:24 +0530] "GET / HTTP/1.1" 404 752
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:55:25 +0530] "GET /hiddenfielddemo/home.jsp HTTP/1.1" 200 333
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:55:35 +0530] "GET /hiddenfielddemo/welcome.jsp?username=vipin+patel&uservisit=Thu+Aug+07+10%3A55%3A25+IST+2025 HTTP/1.1" 200 226
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:55:41 +0530] "GET /hiddenfielddemo/home.jsp HTTP/1.1" 200 333
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:55:46 +0530] "GET /hiddenfielddemo/home.jsp HTTP/1.1" 200 333
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:56:12 +0530] "GET /hiddenfielddemo/welcome.jsp?username=vipin+patel&uservisit=Thu+Aug+07+10%3A55%3A46+IST+2025 HTTP/1.1" 200 226
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:56:33 +0530] "GET /hiddenfielddemo/home.jsp HTTP/1.1" 200 333
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:56:35 +0530] "GET /hiddenfielddemo/home.jsp HTTP/1.1" 200 333
+0:0:0:0:0:0:0:1 - - [07/Aug/2025:10:57:02 +0530] "GET /hiddenfielddemo/welcome.jsp?username=vipin+patel&uservisit=Thu+Aug+07+10%3A56%3A35+IST+2025 HTTP/1.1" 200 226

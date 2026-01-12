@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;in.scalive.code.jdbcexample2&apos; to &apos;jdbcexample3&apos;&#x0D;&#x0A;- Original project: &apos;jdbcEx3&apos;&#x0D;&#x0A;- Original element: &apos;in.scalive.code.jdbcexample2&apos;&#x0D;&#x0A;- Renamed element: &apos;in.scalive.code.jdbcexample3&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;jdbcexample2&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;in.scalive.code{jdbcexample2.java[jdbcexample2" matchStrategy="1" name="jdbcexample3" qualified="false" references="true" similarDeclarations="false" stamp="1748930793354" textual="false" version="1.0"/>
+</session>

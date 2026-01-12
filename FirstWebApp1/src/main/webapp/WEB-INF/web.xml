@@ -1,0 +1,21 @@
+<web-app>
+  <display-name>FirstWebApp1</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+   <servlet>
+                      <servlet-class>myservlets.MyFirstServlet</servlet-class>
+                      <servlet-name>MyFirstServlet</servlet-name>
+              </servlet>
+              <servlet-mapping>
+                       <servlet-name>MyFirstServlet</servlet-name>
+                       <url-pattern>/MyFirstServlet</url-pattern>
+               </servlet-mapping>
+
+  
+</web-app>

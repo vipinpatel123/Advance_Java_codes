@@ -1,0 +1,11 @@
+<web-app>
+  <servlet>
+			<servlet-class>in.scalive.bookapp.controller.BookControllerServlet</servlet-class>
+			<servlet-name>BookControllerServlet</servlet-name>
+		</servlet>
+		<servlet-mapping>
+			<servlet-name>BookControllerServlet</servlet-name>
+			<url-pattern>/BookControllerServlet</url-pattern>
+		</servlet-mapping>
+		
+</web-app>

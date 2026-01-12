@@ -1,0 +1,28 @@
+<web-app>
+  <display-name>ReqDispDemo</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+  <servlet>
+      <servlet-class>myservlets.ServletOne</servlet-class>
+                      <servlet-name>ServletOne</servlet-name>
+              </servlet>
+              <servlet-mapping>
+                       <servlet-name>ServletOne</servlet-name>
+                       <url-pattern>/ServletOne</url-pattern>
+               </servlet-mapping>
+        <servlet>
+      <servlet-class>myservlets.ServletTwo</servlet-class>
+                      <servlet-name>ServletTwo</servlet-name>
+              </servlet>
+              <servlet-mapping>
+                       <servlet-name>ServletTwo</servlet-name>
+                       <url-pattern>/ServletTwo</url-pattern>
+               </servlet-mapping>
+        
+</web-app>
